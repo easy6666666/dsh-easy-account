@@ -1,0 +1,32 @@
+{
+  "name": "dsh-easy-account",
+  "version": "0.0.1",
+  "description": "A minimal placeholder package, ready to be filled with real code.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dsh",
+    "easy",
+    "account"
+  ],
+  "author": "easy66",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/easy6666666/dsh-easy-account.git"
+  },
+  "bugs": {
+    "url": "https://github.com/easy6666666/dsh-easy-account/issues"
+  },
+  "homepage": "https://github.com/easy6666666/dsh-easy-account#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
